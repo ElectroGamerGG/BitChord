@@ -1,0 +1,5 @@
+{
+  "name": "BitChord",
+  "description": "High-fidelity music player with Liquid Glass aesthetics, parametric equalizer, synced lyrics, listening replay, and party rooms.",
+  "requestFramePermissions": []
+}

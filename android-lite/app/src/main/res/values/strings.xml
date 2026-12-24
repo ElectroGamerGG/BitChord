@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BitChord Lite</string>
+
+    <!-- Tabs -->
+    <string name="tab_songs">Songs</string>
+    <string name="tab_folders">Folders</string>
+    <string name="tab_playlists">Playlists</string>
+
+    <!-- Header & Search -->
+    <string name="search_hint">Search songs, artists, folders</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_more">More options</string>
+    <string name="cd_album_art">Album art</string>
+    <string name="cd_new_playlist">New playlist</string>
+
+    <!-- Playback Controls -->
+    <string name="cd_prev">Previous</string>
+    <string name="cd_play">Play</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_next">Next</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_shuffle">Shuffle</string>
+    <string name="cd_repeat">Repeat</string>
+    <string name="cd_queue">Up Next queue</string>
+    <string name="cd_remove">Remove</string>
+    <string name="zero_time">0:00</string>
+    <string name="unknown_artist">Unknown Artist</string>
+    <string name="unknown_title">Unknown Title</string>
+    <string name="unknown_folder">Unknown Folder</string>
+    <string name="nothing_playing">Nothing playing</string>
+    <string name="tap_song_to_play">Tap a song to play</string>
+
+    <!-- Empty & Permission States -->
+    <string name="empty_songs">No local music files found.</string>
+    <string name="empty_folders">No music folders found.</string>
+    <string name="empty_playlists">No playlists yet. Tap + to create one.</string>
+    <string name="empty_playlist_songs">No songs in this playlist yet.</string>
+    <string name="empty_search">No matching items.</string>
+    <string name="scanning">Scanning local audio…</string>
+    <string name="permission_needed">Storage permission is required to scan music on your device.</string>
+    <string name="permission_grant">Grant Permission</string>
+    <string name="permission_denied_toast">Storage permission denied.</string>
+
+    <!-- Actions & Menus -->
+    <string name="action_play">Play</string>
+    <string name="action_play_next">Play Next</string>
+    <string name="action_add_queue">Add to Queue</string>
+    <string name="action_add_playlist">Add to Playlist</string>
+    <string name="action_remove_from_playlist">Remove from Playlist</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_create">Create</string>
+    <string name="action_close">Close</string>
+    <string name="action_clear_queue">Clear Others</string>
+
+    <!-- Dialogs -->
+    <string name="title_new_playlist">New Playlist</string>
+    <string name="title_rename_playlist">Rename Playlist</string>
+    <string name="hint_playlist_name">Playlist name</string>
+    <string name="title_add_to_playlist">Add to Playlist</string>
+    <string name="title_up_next">Up Next (%1$d)</string>
+    <string name="empty_queue">Queue is empty.</string>
+    <string name="title_delete_playlist">Delete \"%1$s\"?</string>
+    <string name="msg_delete_playlist">Songs on your device will not be deleted.</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Settings</string>
+    <string name="setting_album_art">Album Art Thumbnails</string>
+    <string name="setting_album_art_desc">Off by default to save RAM on 512 MB devices (4 MB max cache).</string>
+    <string name="setting_folder_paths">Show Folder Paths</string>
+    <string name="setting_folder_paths_desc">Display full directory path under each folder name.</string>
+    <string name="setting_rescan">Rescan Library</string>
+    <string name="toast_rescanning">Rescanning music library…</string>
+    <string name="toast_added_play_next">Queued to play next</string>
+    <string name="toast_added_queue">Added to queue</string>
+    <string name="toast_added_playlist">Added to %1$s</string>
+    <string name="toast_already_in_playlist">Already in %1$s</string>
+    <string name="toast_playlist_created">Created %1$s</string>
+    <string name="toast_track_error">Skipped unreadable track</string>
+    <string name="toast_no_tracks_playable">Could not play any tracks in queue</string>
+    <string name="toast_shuffle_on">Shuffle on</string>
+    <string name="toast_shuffle_off">Shuffle off</string>
+    <string name="toast_repeat_off">Repeat off</string>
+    <string name="toast_repeat_all">Repeat all</string>
+    <string name="toast_repeat_one">Repeat one</string>
+    <string name="toast_art_on">Album art enabled</string>
+    <string name="toast_art_off">Album art disabled (cache cleared)</string>
+
+    <!-- Counts -->
+    <string name="song_count_one">1 song</string>
+    <string name="song_count_many">%1$d songs</string>
+    <string name="playlist_count_summary">%1$d playlists</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Playback</string>
+    <string name="notification_channel_desc">Local music playback controls</string>
+</resources>
