@@ -1,27 +1,20 @@
-# BitChord (Web)
+# BitChord (Lite Music Player)
 
-A React + Vite + TypeScript rewrite of the **BitChord** Android music player, preserving its Liquid Glass visual identity, pure black dark mode / light mode, 10-slot parametric equalizer, synced lyrics, listening replay statistics, local audio playback, sources management, and Listen Together party rooms.
+A stripped-down, offline-only Android music player built with Kotlin and Jetpack Compose, supporting **Android 5.0 (API 21) through Android 6.0.1 (API 23) and newer**. All streaming, equalizer, lyrics, social, stats, and synthesizer extras have been removed so the app focuses purely on fast, reliable local music playback.
 
-## Features Ported
+## Highlights
 
-- **Navigation & Shell**: 5 primary tabs (**Home**, **Explore**, **Radio**, **Library**, **Search**) with a responsive desktop sidebar and floating Liquid Glass mobile bottom tab bar + mini player pill.
-- **Web Audio Playback Engine**: Real-time harmonic synthesis for the built-in catalog plus full local file playback (`MP3`, `FLAC`, `WAV`, `M4A`, `OGG`) routed through a live Web Audio API 10-slot `BiquadFilterNode` cascade, preamp make-up gain, spatial widening, karaoke vocal cut filter, stereo panner balance, and peak limiter.
-- **Now Playing**: Full-screen ambient artwork mesh player with live frequency visualizer bars, synced clickable lyrics (with optional translations and timing offset), shareable lyric quote card, tiered queue management (reorder, remove, clear upcoming), sleep timer, and audio pipeline readout.
-- **Equalizer**: Faithful port of BitChord's **Dynamic** 11×11 Tone Pad (Broad/Focused Q tilt & contour) and **Manual** 7-band equalizer (60 Hz–14 kHz, 16 presets, live SVG frequency response curve, stereo balance).
-- **Replay**: Listening stats aggregated from playback history across `This Week`, `This Month`, and `All Time` with Top Songs, Top Artists, Top Genres, and a shareable summary poster.
-- **Listen Together**: Local simulation of party room creation, 6-character invite codes, host-only control toggle, member list, and synced playback readout.
-- **Library, Sources & Settings**: Playlist CRUD with pinning, liked songs, offline downloads list, local file importer, history, configurable sources (YouTube Music, JioSaavn, WebDAV, SMB, custom addons), Dark/Light theme switcher, Home Layout reorder/visibility editor, and JSON backup export/import.
+- **Wide Legacy Support**: `minSdk = 21` (Android 5.0, 5.1, 6.0, 6.0.1+).
+- **Offline Only**: Zero `INTERNET` permission and zero broad storage permissions — import `MP3`, `M4A/AAC`, `FLAC`, `OGG`, or `WAV` files via Android's document picker (or open any audio file directly from a file manager).
+- **Lean Music Library**: 3 clean tabs — **Songs**, **Folders** (inline drill-down), and **Playlists** (create, rename, delete, add/remove tracks) — with instant search filtering.
+- **Reliable Background Playback**: Foreground `MusicService` powered by Android's built-in `MediaPlayer`, `MediaSessionCompat`, media notification controls (Previous, Play/Pause, Next, Close), audio focus handling, headphone-unplug auto-pause, and `PARTIAL_WAKE_LOCK`.
+- **Full-Screen Now Playing**: Embedded album art (`RGB_565` with a strict 4 MB LRU cache), seek bar, Shuffle, Previous / Play-Pause / Next, Repeat (Off / All / One), and reorderable **Up Next** queue.
+- **Lightweight Footprint**: Removed unused bundled artwork (~4.6 MB), `kotlinx.serialization`, and `material-icons-extended` in favor of built-in `org.json` and tiny vector drawables.
 
-## Stubbed / Web Limitations
+## Build
 
-- **Native Android / Hardware Audio**: Exclusive USB DAC bit-perfect output, DSD decoding, Bluetooth codec control, Wear OS installer, Android Auto, and home screen widgets are omitted in the browser runtime.
-- **External Backends**: YouTube Music/Spotify/Discord/Last.fm OAuth sign-in, WebDAV/SMB LAN connections, and live Listen Together WebSocket sync are represented locally in browser state / `localStorage`.
-
-## Development
+Requires JDK 21 and Android SDK 36:
 
 ```bash
-npm install
-npm run dev
+./gradlew :app:assembleDebug
 ```
-
-Runs on `http://0.0.0.0:3000`.

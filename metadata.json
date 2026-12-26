@@ -1,5 +1,5 @@
 {
   "name": "BitChord",
-  "description": "High-fidelity music player with Liquid Glass aesthetics, parametric equalizer, synced lyrics, listening replay, and party rooms.",
+  "description": "Lightweight Android music player (Android 5.0 / 6.0.1+) with local playback, real YouTube Music login, built-in JioSaavn addon, and custom HTTP addons.",
   "requestFramePermissions": []
 }

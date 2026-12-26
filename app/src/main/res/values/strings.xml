@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BitChord</string>
+    <string name="tab_songs">Songs</string>
+    <string name="tab_playlists">Playlists</string>
+    <string name="tab_online">Online</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_add_to_playlist">Add to playlist</string>
+    <string name="action_add_music">Add Music</string>
+    <string name="action_search">Search</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_back">Back</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_next">Next</string>
+    <string name="action_prev">Previous</string>
+    <string name="action_shuffle">Shuffle</string>
+    <string name="action_repeat">Repeat</string>
+    <string name="action_queue">Queue</string>
+    <string name="action_close">Close</string>
+    <string name="action_more">More options</string>
+    <string name="notification_channel_name">Music Playback</string>
+    <string name="notification_channel_desc">Controls for currently playing music</string>
+    <string name="empty_songs_title">No music yet</string>
+    <string name="empty_songs_subtitle">Tap Add Music to select MP3, M4A, FLAC, OGG, or WAV files from your device.</string>
+    <string name="empty_playlists_title">No playlists yet</string>
+    <string name="empty_playlists_subtitle">Create a playlist to group your favorite tracks.</string>
+    <string name="search_hint">Search songs, artists, or folders</string>
+    <string name="yt_login_title">Sign in to YouTube Music</string>
+    <string name="yt_login_subtitle">Sign in to your Google account for YouTube Music</string>
+    <string name="yt_login_signed_in">Signed in!</string>
+    <string name="yt_login_verified">Session verified!</string>
+    <string name="yt_login_error_title">Sign-in browser stopped</string>
+    <string name="yt_login_error_body">The built-in browser couldn\'t start or stopped unexpectedly on this device. Try again, or paste your music.youtube.com cookie below.</string>
+    <string name="yt_login_retry">Try again</string>
+    <string name="yt_login_cookie_label">YouTube Music cookie (optional fallback)</string>
+    <string name="yt_login_cookie_hint">Paste cookie header containing SAPISID</string>
+    <string name="yt_login_cookie_save">Save cookie</string>
+    <string name="action_download">Download to device</string>
+    <string name="yt_login_cookie_invalid">Cookie must include a valid SAPISID value from music.youtube.com.</string>
+</resources>
